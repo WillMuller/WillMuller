@@ -1,12 +1,11 @@
 ##olá Sou Willian 👋
-- 🌱 Estudando C#
-- 😄 Pronouns: Ele/Dele
+
 
     # Willian Muller
 
 **`Desenvolvedor FullStack`**
 
-Me chamo Willian Muller, tenho 27 anos e sou natural do Santa Catarina. Concluí o ensino médio IMT, com o curso técnico em informática. Atualmente, estou cursando Engenharia de Software Uniaselvi. Sou apaixonado por tecnologia 
+Me chamo Willian Muller, tenho 27 anos e sou natural do Santa Catarina. Concluí o ensino médio EEFIMT, com o curso técnico em informática. Atualmente, estou cursando Engenharia de Software Uniaselvi. Sou apaixonado por tecnologia 
 <p align="center">
     <a href="https://github.com/WillMuller?tab=repositories&sort=stargazers">
         <img 
