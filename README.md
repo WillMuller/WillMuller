@@ -1,6 +1,4 @@
-## Olá, sou o Willian 👋
-
-# Willian Muller
+# Olá, sou o Willian Muller 👋
 
 **`Desenvolvedor FullStack`**
 
@@ -29,6 +27,7 @@ Hoje trabalho criando e treinando IAs de vendas e com automação de processos.
 
 ### 🚀 Projetos em destaque
 
+- **[MercadoGest](https://github.com/WillMuller/My-Project-)** — Sistema de gestão para mercado pequeno: API REST em Node.js + Express, painel web, estoque automático, 8 testes automatizados e gráfico de vendas dos últimos 7 dias.
 - **[Masmorras Mágicas](https://github.com/WillMuller/Masmorras-Magicas)** — Jogo de cartas estilo D&D no universo de Harry Potter, para celular: 60 andares em 6 atos, feitiços, Horcruxes, mascotes 3D, sistema de níveis e modo cooperativo.
 - **[CoffeSyn Barista](https://github.com/WillMuller/CoffeSyn)** — Jogo de barista para celular: monte o café na ordem certa da receita e sirva antes da paciência do cliente acabar.
 
