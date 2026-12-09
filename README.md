@@ -135,12 +135,12 @@ Hoje trabalho criando e treinando IAs de vendas e com automação de processos.
     alt="GitHub Stats"
     height="200"
     style="padding-right: 10px;"
-    src="https://github-readme-stats.vercel.app/api?username=WillMuller&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WillMuller&theme=tokyonight"
   />
   <img
     align="left"
-    alt="GitHub Stats"
+    alt="Sequência de contribuições"
     height="200"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=WillMuller&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
+    src="https://streak-stats.demolab.com/?user=WillMuller&theme=tokyonight&locale=pt-br"
   />
 </p>
