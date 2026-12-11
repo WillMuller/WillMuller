@@ -26,6 +26,8 @@ Hoje trabalho criando e treinando IAs de vendas e com automação de processos.
 ---
 
 ### 🚀 Projetos em destaque
+- **[Fluxer](https://github.com/WillMuller/Fluxer)** — CRM completo para empresas que vendem pelo WhatsApp: agentes de IA treináveis por produto, funil de vendas vivo, caixa de entrada unificada, painel de conversão da IA e automações. Node.js + Express, 15 testes automatizados.
+- **[Forkwords](https://github.com/WillMuller/Forkwords)** — Sistema completo de gestão e estoque: dashboard, PDV com baixa automática, financeiro, relatórios e alertas inteligentes. Node.js + Express, 19 testes automatizados.
 
 - **[MercadoGest](https://github.com/WillMuller/My-Project-)** — Sistema de gestão para mercado pequeno: API REST em Node.js + Express, painel web, estoque automático, 8 testes automatizados e gráfico de vendas dos últimos 7 dias.
 - **[Masmorras Mágicas](https://github.com/WillMuller/Masmorras-Magicas)** — Jogo de cartas estilo D&D no universo de Harry Potter, para celular: 60 andares em 6 atos, feitiços, Horcruxes, mascotes 3D, sistema de níveis e modo cooperativo.
